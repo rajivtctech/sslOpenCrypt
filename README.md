@@ -302,7 +302,7 @@ Open an issue or start a discussion on GitHub. All contributions licensed under 
 | Document | Description |
 |---|---|
 | [`sslOpenCrypt_Specification_v0.3.docx`](sslOpenCrypt_Specification_v0.3.docx) | Full product specification including architecture, module specs, design decisions, OTA use case |
-| [`sslOpenCrypt_Complete_Book_v1.0.docx`](sslOpenCrypt_Complete_Book_v1.0.docx) | Complete reference book — product spec + cryptography reference + India DSC ecosystem guide |
+| [`sslOpenCrypt_Complete_Book_v1.0.pdf`](sslOpenCrypt_Complete_Book_v1.0.pdf) | Complete reference book — product spec + cryptography reference + India DSC ecosystem guide |
 
 ---
 

@@ -48,8 +48,8 @@ sslopencrypt-gui = "main:main"
 
 [project.urls]
 Homepage = "https://tctech.co.in"
-Repository = "https://github.com/tctech-co-in/sslopencrypt"
-"Bug Tracker" = "https://github.com/tctech-co-in/sslopencrypt/issues"
+Repository = "https://github.com/rajivtctech/sslOpenCrypt"
+"Bug Tracker" = "https://github.com/rajivtctech/sslOpenCrypt/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
