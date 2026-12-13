@@ -21,7 +21,7 @@ Opencrypt/                              ← git root (github.com/rajivtctech/ssl
 │   ├── Complete-Book.md               ← Editable source for the Complete Book
 │   ├── Specification.md               ← Editable source for the Specification
 │   └── Home.md
-├── sslOpenCrypt_Complete_Book_v1.0.docx   ← Generated from Complete-Book.md
+├── sslOpenCrypt_Complete_Book_v1.0.pdf    ← Generated from Complete-Book.md
 └── sslOpenCrypt_Specification_v0.3.docx   ← Generated from Specification.md
 ```
 
@@ -83,10 +83,11 @@ Rules:
 - Ghost Crypt format change → update Section 8B binary layout description and recovery procedure
 - India DSC new feature → update the India DSC section and the portal table
 
-The `.docx` files (`sslOpenCrypt_Complete_Book_v1.0.docx`,
-`sslOpenCrypt_Specification_v0.3.docx`) are generated from the Markdown sources
-using the Python scripts at the repo root (`update_book_lo_chapter.py`, etc.).
-Run the relevant script after editing the Markdown to regenerate the `.docx`.
+The Complete Book ships as a PDF (`sslOpenCrypt_Complete_Book_v1.0.pdf`) and the
+Specification as a `.docx` (`sslOpenCrypt_Specification_v0.3.docx`), both generated
+from the Markdown sources using the Python scripts at the repo root
+(`update_book_lo_chapter.py`, etc.). After regenerating the book `.docx`, export it to
+PDF (`soffice --headless --convert-to pdf`) and commit only the PDF.
 
 ### 4 — Commit and Push to GitHub
 
